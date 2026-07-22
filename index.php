@@ -63,7 +63,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <div class="form-group">
                 <label for="password">Contraseña</label>
                 <!-- DEFECTO: campo de tipo text en lugar de password -->
-                <input type="text"
+                <input type="password"
                        id="password"
                        name="password"
                        placeholder="Ingrese su contraseña"
